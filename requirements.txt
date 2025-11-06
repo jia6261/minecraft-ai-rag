@@ -1,0 +1,8 @@
+langchain-community
+langchain-core
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+torch
